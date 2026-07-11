@@ -28,7 +28,7 @@ Actualmente:
 
 <img align="left" src="https://i.imgur.com/FlYqF0A.png" width="300" alt="Arte Furry 2">
 
-### 🛠️ Mis Herramientas y Habilidades
+### 🛠️ Skills :3
 
 i know how to use:
 
