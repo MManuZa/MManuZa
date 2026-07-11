@@ -3,8 +3,10 @@
   
   <h1 style="color: #c77dff;">¡Hiiiiii :3!  🐾✨</h1>
   <p><i>Silly Minecraft Mods and random stuffs :3c</i></p>
-  
+
+  <a href="https://modrinth.com/user/ManuZa" target="_blank">
   <img src="https://img.shields.io/badge/Minecraft-Silly_Mods-FF69B4?style=for-the-badge&logo=minecraft&logoColor=white">
+  </a>
   <img src="https://img.shields.io/badge/Blockbench-Modelado_3D-8A2BE2?style=for-the-badge&logo=blockbench&logoColor=white">
   <img src="https://img.shields.io/badge/Texturizado-Pixel_Art-FF1493?style=for-the-badge&logo=aseprite&logoColor=white">
 </div>
