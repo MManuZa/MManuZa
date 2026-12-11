@@ -101,7 +101,7 @@ Lo que sé usar:
 
 <div align="center">
 
-![snake](https://raw.githubusercontent.com/MManuZa/MManuZa/output/github-snake-dark.svg)
+![snake](https://raw.githubusercontent.com/MManuZa/MManuZa/output/github-snake-dark.svg?v=2)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D94BFF,100:0D1117&height=3" width="100%" alt="divider"/>
 
