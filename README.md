@@ -44,8 +44,10 @@ Lo que sé usar:
 1. **Blockbench:** lo amo (otra vez).
 2. **Blender:** +800 horas y conozco como el 10%, pero es divertido.
 3. **Java / Modloaders (NeoForge/Fabric):** esperando que algún día exista un solo modloader global.
-4. **Substance Painter / GIMP / Photoshop:** porque sí. Uso GIMP + Blockbench para hacer texturas de MC.
-5. **Animación:** aún aprendiendo, sobre todo en Blender y Blockbench.
+4. **Desarrollo Web (HTML / CSS / JavaScript):** creando páginas, apps web y temas personalizados.
+5. **Agentes de IA:** sé usar y dirigir muy bien agentes de IA para diseñar, automatizar y acelerar proyectos.
+6. **Substance Painter / GIMP / Photoshop:** porque sí. Uso GIMP + Blockbench para hacer texturas de MC.
+7. **Animación:** aún aprendiendo, sobre todo en Blender y Blockbench.
 
 <br clear="both"/>
 
@@ -59,7 +61,15 @@ Lo que sé usar:
 <tr><td><b>&nbsp;CODE&nbsp;</b></td><td>
 
 ![Java](https://img.shields.io/badge/Java-2E2A4A?style=for-the-badge&logo=openjdk&logoColor=F8C8FF)
+![HTML5](https://img.shields.io/badge/HTML5-2E2A4A?style=for-the-badge&logo=html5&logoColor=F8C8FF)
+![CSS3](https://img.shields.io/badge/CSS3-2E2A4A?style=for-the-badge&logo=css&logoColor=F8C8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-2E2A4A?style=for-the-badge&logo=javascript&logoColor=F8C8FF)
 ![Git](https://img.shields.io/badge/Git-2E2A4A?style=for-the-badge&logo=git&logoColor=F8C8FF)
+
+</td></tr>
+<tr><td><b>&nbsp;IA&nbsp;</b></td><td>
+
+![AI Agents](https://img.shields.io/badge/Agentes%20de%20IA-2E2A4A?style=for-the-badge&logo=probot&logoColor=F8C8FF)
 
 </td></tr>
 <tr><td><b>&nbsp;3D&nbsp;</b></td><td>
